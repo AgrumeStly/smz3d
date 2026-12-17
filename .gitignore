@@ -1,0 +1,6 @@
+/*
+!/.gitignore
+!/netlify.toml
+!/public/
+/public/*
+!/public/index.html
